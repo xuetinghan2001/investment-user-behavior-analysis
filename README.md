@@ -1,2 +1,25 @@
-# investment-user-behavior-analysis
-Retail investment user behavior analysis using MySQL and Python visualization
+# 零售投资用户行为分析
+
+## 项目简介
+基于MySQL数据库，对零售投资平台的用户行为和产品数据进行分析，使用Python进行数据可视化。
+
+## 技术栈
+- MySQL 8.0 — 数据存储与查询
+- Python (pandas, matplotlib) — 数据分析与可视化
+- DBeaver — 数据库管理工具
+
+## 分析内容
+1. 各产品类型交易金额排名
+2. 用户资产分层与平均交易金额分析
+3. 月度交易趋势分析
+4. 流失用户识别（超过60天未交易）
+5. 高价值用户画像（总投资金额>50000）
+
+## 核心发现
+- 股票基金交易金额最高（35万元），占总交易额47%
+- 高净值用户平均交易金额是低资产用户的14倍
+- 2月份交易金额出现明显低谷（春节效应）
+- 识别出4名流失风险用户，建议优先召回
+
+## 可视化结果
+![Dashboard](investment_dashboard.png)
